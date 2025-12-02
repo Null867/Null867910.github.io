@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #0b0e1a;
+    color: white;
+}
+
+/* ---------------- HEADER ---------------- */
+.hero {
+    width: 100%;
+    height: 80vh;
+    background-image: url('banner-galaxia.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.banner {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+}
+
+.banner h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 12px 25px;
+    background-color: #5100ff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+/* ---------------- CATEGORÍAS ---------------- */
+.categories {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+.category {
+    width: 30%;
+    height: 200px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+/* Imágenes reales */
+.planeta {
+    background-image: url('categoria-planetas.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.galaxia {
+    background-image: url('categoria-galaxias.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.nebulosa {
+    background-image: url('categoria-nebulosas.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* ---------------- ABOUT ---------------- */
+.about {
+    display: flex;
+    padding: 60px;
+    gap: 40px;
+}
+
+.about-img img {
+    width: 400px;
+    border-radius: 10px;
+}
+
+.about-text {
+    max-width: 500px;
+}
+
+/* ---------------- PRODUCTS ---------------- */
+.products {
+    padding: 60px;
+}
+
+.title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    width: 30%;
+    background-color: #111728;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card-img img {
+    width: 100%;
+}
+
+.card-info {
+    padding: 20px;
+}
+
+/* ---------------- FOOTER ---------------- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0a0c16;
+}
